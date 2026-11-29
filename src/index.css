@@ -1226,6 +1226,26 @@ section {
   font-weight: 600;
 }
 
+.education {
+  color: var(--text);
+  font: 400 1rem/1.65 var(--body);
+}
+
+.education-entry {
+  margin-inline: clamp(1rem, 3vw, 1.75rem);
+  padding-block: 1rem;
+}
+
+.education-entry h4 {
+  margin-bottom: 0.25rem;
+  font-size: 1.125rem;
+}
+
+.education-entry + .education-entry {
+  border-top: 1px solid var(--panel-line);
+}
+
+
 .stat-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
