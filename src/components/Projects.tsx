@@ -46,6 +46,15 @@ export const Projects: React.FC = () => {
       liveUrl: "https://srilaw-ai.vercel.app/"
     },
     {
+      tabName: "exquisitetea.tsx",
+      title: "ExquisiteTea Exports – Ceylon Tea Exporter Website",
+      desc: "Built an editorial-style, animation-led website for a Colombo-based Ceylon tea house, presenting its bulk tea, private label, and signature blend services with scroll-driven storytelling, a pinned \"making of tea\" sequence, and 3D animated leaf and bird scenes.",
+      stack: ["Next.js", "React", "TypeScript", "GSAP", "Framer Motion", "Three.js", "React Three Fiber", "CSS"],
+      image: "/projects/exquisitetea_1_2x.webp",
+      sourceUrl: "https://github.com/SanjanaFernando/tea-and-herb",
+      liveUrl: "https://exquisiteteaexports.vercel.app/"
+    },
+    {
       tabName: "booktalk_chat.tsx",
       title: "BookTalk – AI Chat Application",
       desc: "Built a Next.js chat application featuring a clean web UI to interact with a Groq-hosted Llama model, leveraging advanced streaming capabilities.",
